@@ -1,4 +1,4 @@
-# [Batiste Ansaldi]
+# Batiste Ansaldi
 
 **Réseau, VoIP et support B2B en entreprise ; homelab Proxmox à 3 hôtes avec SIEM, annuaire LDAP, sauvegardes croisées et déploiement Ansible.**
 
