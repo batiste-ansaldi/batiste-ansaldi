@@ -1,16 +1,28 @@
-## Hi there 👋
+# [Batiste Ansaldi]
 
-<!--
-**batiste-ansaldi/batiste-ansaldi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Réseau, VoIP et support B2B en entreprise ; homelab Proxmox à 3 hôtes avec SIEM, annuaire LDAP, sauvegardes croisées et déploiement Ansible.**
 
-Here are some ideas to get you started:
+BTS SIO SISR (2e année), en alternance. Objectif : Licence Pro ASSR (administration et sécurité des systèmes et réseaux) en alternance, 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Domaines
+
+**Réseau et VoIP**
+Plus d'une centaine d'installations clients menées en autonomie : accès fibre avec secours 4G/5G, VLAN, Wi-Fi, VPN, téléphonie 3CX (2 certifications), support N1/N2.
+
+**Systèmes et virtualisation**
+Homelab de 3 hôtes Proxmox VE : LXC et VM, Proxmox Backup Server croisé, snapshots ZFS, copie hors site, annuaire LDAP central avec 2FA.
+
+**Sécurité et automatisation**
+pfSense, Wazuh, Suricata, moindre privilège. Mises à jour et déploiements par Ansible, supervision Prometheus et Grafana. Tout est documenté : procédures, décisions d'architecture, retours d'incident.
+
+## Projets
+
+| Projet | Contenu |
+|---|---|
+| [Homelab v2] | 3 hôtes Proxmox, 3 VLAN, décisions d'architecture documentées |
+| [Plateforme de supervision] | Déploiement par Ansible, Zabbix, Loki, alertes |
+| [Sauvegarde et continuité] | PBS croisés, copie hors site, test de restauration |
+
+## Liens
+
+[Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi-b63279333/)
