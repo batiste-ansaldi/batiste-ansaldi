@@ -1,26 +1,57 @@
 # Batiste Ansaldi
 
-**Réseau, VoIP et support B2B en entreprise ; homelab Proxmox à 3 hôtes avec SIEM, annuaire LDAP, sauvegardes croisées et déploiement Ansible.**
+**EN** · [Français](#français)
+
+**Systems and network technician (work-study): B2B networks, VoIP and support, plus a 3-node Proxmox homelab with SIEM, central LDAP directory, cross backups and Ansible maintenance.**
+
+BTS SIO SISR (2nd year), work-study. Next step: Licence Pro ASSR (system and network administration and security), work-study, 2027.
+
+## What I do
+
+**Networks and VoIP**
+100+ customer installations delivered autonomously: fibre with 4G/5G failover, VLANs, Wi-Fi, VPN, 3CX telephony (2 certifications), L1/L2 support.
+
+**Systems and virtualization**
+3-node Proxmox VE homelab: LXC and VMs, cross-replicated Proxmox Backup Server, ZFS snapshots, off-site copy, central LDAP directory with 2FA.
+
+**Security and automation**
+pfSense, Wazuh, Suricata, least privilege. Updates and deployments with Ansible, monitoring with Prometheus and Grafana. Everything is documented: procedures, architecture decisions, incident reviews.
+
+## Projects
+
+| Project | What it is |
+|---|---|
+| [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Safe updates for a Proxmox homelab with Ansible: snapshot before every update, dry-run mode, read-only reports on backups and ZFS. CI: ansible-lint, yamllint, gitleaks. |
+
+## Links
+
+[Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi-b63279333/)
+
+---
+
+## Français
+
+**Technicien systèmes et réseaux en alternance : réseau, VoIP et support B2B, et un homelab Proxmox à 3 hôtes avec SIEM, annuaire LDAP central, sauvegardes croisées et maintenance par Ansible.**
 
 BTS SIO SISR (2e année), en alternance. Objectif : Licence Pro ASSR (administration et sécurité des systèmes et réseaux) en alternance, 2027.
 
-## Domaines
+### Ce que je fais
 
 **Réseau et VoIP**
-Plus d'une centaine d'installations clients menées en autonomie : accès fibre avec secours 4G/5G, VLAN, Wi-Fi, VPN, téléphonie 3CX (2 certifications), support N1/N2.
+Plus de 100 installations clients menées en autonomie : fibre avec secours 4G/5G, VLAN, Wi-Fi, VPN, téléphonie 3CX (2 certifications), support N1/N2.
 
 **Systèmes et virtualisation**
-Homelab de 3 hôtes Proxmox VE : LXC et VM, Proxmox Backup Server croisé, snapshots ZFS, copie hors site, annuaire LDAP central avec 2FA.
+Homelab de 3 hôtes Proxmox VE : LXC et VM, Proxmox Backup Server en réplication croisée, snapshots ZFS, copie hors site, annuaire LDAP central avec 2FA.
 
 **Sécurité et automatisation**
 pfSense, Wazuh, Suricata, moindre privilège. Mises à jour et déploiements par Ansible, supervision Prometheus et Grafana. Tout est documenté : procédures, décisions d'architecture, retours d'incident.
 
-## Projets
+### Projets
 
 | Projet | Contenu |
 |---|---|
-| [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Mises à jour d'un homelab Proxmox avec Ansible : snapshot avant chaque mise à jour, mode simulation, rapports en lecture seule sur les sauvegardes et ZFS. CI : ansible-lint, yamllint, gitleaks. |
+| [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Mises à jour sûres d'un homelab Proxmox avec Ansible : snapshot avant chaque mise à jour, mode simulation, rapports en lecture seule sur les sauvegardes et ZFS. CI : ansible-lint, yamllint, gitleaks. |
 
-## Liens
+### Liens
 
 [Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi-b63279333/)
