@@ -19,9 +19,7 @@ pfSense, Wazuh, Suricata, moindre privilège. Mises à jour et déploiements par
 
 | Projet | Contenu |
 |---|---|
-| [Homelab v2] | 3 hôtes Proxmox, 3 VLAN, décisions d'architecture documentées |
-| [Plateforme de supervision] | Déploiement par Ansible, Zabbix, Loki, alertes |
-| [Sauvegarde et continuité] | PBS croisés, copie hors site, test de restauration |
+| [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Mises à jour d'un homelab Proxmox avec Ansible : snapshot avant chaque mise à jour, mode simulation, rapports en lecture seule sur les sauvegardes et ZFS. CI : ansible-lint, yamllint, gitleaks. |
 
 ## Liens
 
