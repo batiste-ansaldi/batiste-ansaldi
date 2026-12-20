@@ -22,6 +22,7 @@ pfSense, Wazuh, Suricata, least privilege. Updates and deployments with Ansible,
 | Project | What it is |
 |---|---|
 | [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Safe updates for a Proxmox homelab with Ansible: snapshot before every update, dry-run mode, read-only reports on backups and ZFS. CI: ansible-lint, yamllint, gitleaks. |
+| [infra-opsec](https://github.com/batiste-ansaldi/infra-opsec) | Detects infrastructure leaks (private IPs, hostnames, internal domains, personal paths) in a git repository **and its whole history** before publishing; complements secret scanners such as gitleaks. Python, standard library only, 230 tests, CI on Python 3.11–3.13. |
 
 ## Links
 
@@ -51,6 +52,7 @@ pfSense, Wazuh, Suricata, moindre privilège. Mises à jour et déploiements par
 | Projet | Contenu |
 |---|---|
 | [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Mises à jour sûres d'un homelab Proxmox avec Ansible : snapshot avant chaque mise à jour, mode simulation, rapports en lecture seule sur les sauvegardes et ZFS. CI : ansible-lint, yamllint, gitleaks. |
+| [infra-opsec](https://github.com/batiste-ansaldi/infra-opsec) | Détecte les fuites d'infrastructure (IP privées, noms de machines, domaines internes, chemins personnels) dans un dépôt git **et tout son historique** avant publication ; complète les scanners de secrets comme gitleaks. Python sans dépendance, 230 tests, CI sur Python 3.11 à 3.13. |
 
 ### Liens
 
