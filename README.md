@@ -2,7 +2,7 @@
 
 **EN** · [Français](#français)
 
-**Systems and network technician (work-study): B2B networks, VoIP and support, plus a 3-node Proxmox homelab with SIEM, central LDAP directory, cross backups and Ansible maintenance.**
+**Systems, network and telecom technician (work-study): B2B networks, VoIP and support, plus a 3-node Proxmox homelab with SIEM, central LDAP directory, cross backups and Ansible maintenance.**
 
 BTS SIO SISR (2nd year), work-study. Next step: Licence Pro ASSR (system and network administration and security), work-study, 2027.
 
@@ -27,13 +27,13 @@ pfSense, Wazuh, Suricata, least privilege. Updates and deployments with Ansible,
 
 ## Links
 
-[Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi-b63279333/)
+[Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi)
 
 ---
 
 ## Français
 
-**Technicien systèmes et réseaux en alternance : réseau, VoIP et support B2B, et un homelab Proxmox à 3 hôtes avec SIEM, annuaire LDAP central, sauvegardes croisées et maintenance par Ansible.**
+**Technicien systèmes, réseaux et télécoms en alternance : réseau, VoIP et support B2B, et un homelab Proxmox à 3 hôtes avec SIEM, annuaire LDAP central, sauvegardes croisées et maintenance par Ansible.**
 
 BTS SIO SISR (2e année), en alternance. Objectif : Licence Pro ASSR (administration et sécurité des systèmes et réseaux) en alternance, 2027.
 
@@ -58,4 +58,7 @@ pfSense, Wazuh, Suricata, moindre privilège. Mises à jour et déploiements par
 
 ### Liens
 
-[Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi-b63279333/)
+[Portfolio](https://portfolio.net-flow.fr) · [LinkedIn](https://www.linkedin.com/in/batiste-ansaldi)
+````
+
+Le lien LinkedIn ne fonctionnera que si l'URL `linkedin.com/in/batiste-ansaldi` est bien active sur ton profil. Teste-la dans un navigateur avant de publier.
