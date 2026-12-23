@@ -23,6 +23,7 @@ pfSense, Wazuh, Suricata, least privilege. Updates and deployments with Ansible,
 |---|---|
 | [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Safe updates for a Proxmox homelab with Ansible: snapshot before every update, dry-run mode, read-only reports on backups and ZFS. CI: ansible-lint, yamllint, gitleaks. |
 | [infra-opsec](https://github.com/batiste-ansaldi/infra-opsec) | Detects infrastructure leaks (private IPs, hostnames, internal domains, personal paths) in a git repository **and its whole history** before publishing; complements secret scanners such as gitleaks. Python, standard library only, 230 tests, CI on Python 3.11–3.13. |
+| [homelab-alerting-as-code](https://github.com/batiste-ansaldi/homelab-alerting-as-code) | Prometheus alert rules for a Proxmox homelab, with a unit test for every rule, a tested Alertmanager routing and deliberate-breakage checks (90 of 90 caught). The same scripts run locally and in CI. |
 
 ## Links
 
@@ -53,6 +54,7 @@ pfSense, Wazuh, Suricata, moindre privilège. Mises à jour et déploiements par
 |---|---|
 | [homelab-maintenance-ansible](https://github.com/batiste-ansaldi/homelab-maintenance-ansible) | Mises à jour sûres d'un homelab Proxmox avec Ansible : snapshot avant chaque mise à jour, mode simulation, rapports en lecture seule sur les sauvegardes et ZFS. CI : ansible-lint, yamllint, gitleaks. |
 | [infra-opsec](https://github.com/batiste-ansaldi/infra-opsec) | Détecte les fuites d'infrastructure (IP privées, noms de machines, domaines internes, chemins personnels) dans un dépôt git **et tout son historique** avant publication ; complète les scanners de secrets comme gitleaks. Python sans dépendance, 230 tests, CI sur Python 3.11 à 3.13. |
+| [homelab-alerting-as-code](https://github.com/batiste-ansaldi/homelab-alerting-as-code) | Règles d'alerte Prometheus pour un homelab Proxmox : un test unitaire par règle, un routage Alertmanager testé et des défauts introduits volontairement pour prouver que les tests savent échouer (90 sur 90 détectés). Les mêmes scripts en local et en CI. |
 
 ### Liens
 
